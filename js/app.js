@@ -414,7 +414,7 @@
       box.classList.toggle('scroll', diff > 4); box.style.setProperty('--shift', -(diff + 12) + 'px');
     });
     $('#mpTitle').textContent = s ? s.title : 'Sin canciones todavía';
-    $('#mpArtist').textContent = s ? (s.artist || 'Nuestra canción ♥') : 'Toca “Agregar canción”';
+    $('#mpArtist').textContent = s ? (s.artist || 'Reproductor') : 'Toca “Agregar canción”';
   }
   function renderPlaylist() {
     const ul = $('#mpList');
