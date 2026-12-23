@@ -451,7 +451,7 @@
   function mediaSession(s) {
     if (!('mediaSession' in navigator)) return;
     try {
-      navigator.mediaSession.metadata = new MediaMetadata({ title: s.title, artist: s.artist || 'Nuestra Canción ♥', album: 'Descubre tu sorpresa' });
+      navigator.mediaSession.metadata = new MediaMetadata({ title: s.title, artist: s.artist || 'Reproductor', album: 'Descubre tu sorpresa' });
       navigator.mediaSession.setActionHandler('play', toggle); navigator.mediaSession.setActionHandler('pause', toggle);
       navigator.mediaSession.setActionHandler('nexttrack', () => next()); navigator.mediaSession.setActionHandler('previoustrack', prev);
     } catch (e) {}
