@@ -406,7 +406,7 @@
   }
   function updatePill() {
     const s = playlist[idx] || (playlist.length ? playlist[0] : null);
-    const name = s ? s.title : 'Nuestra Canción';
+    const name = s ? s.title : 'Reproductor';
     const box = $('#songName'), sp = box.firstElementChild;
     sp.textContent = name;
     requestAnimationFrame(() => {
